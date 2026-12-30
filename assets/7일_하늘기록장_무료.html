@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7일 하늘 기록장 (무료 인쇄용) — 구름 다듬소</title>
+<meta name="description" content="하루 한 줄, 같은 시간에 1분 관찰 — 구름 다듬소 무료 7일 하늘 기록장. 브라우저에서 바로 적고 A4 한 장으로 인쇄할 수 있습니다.">
+<style>
+:root{--ink:#26364A;--dew:#5C9EAD;--fog:#8A98A8;--apricot:#F2A46B;--bg:#EAF2FA;--line:rgba(38,54,74,.16)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;line-height:1.65;word-break:keep-all}
+.wrap{max-width:920px;margin:0 auto;padding:28px 22px 60px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.brand{font-family:Georgia,"Nanum Myeongjo",serif;font-weight:700;font-size:18px;text-decoration:none;color:var(--ink)}
+.brand small{display:block;font-family:system-ui,sans-serif;font-weight:500;font-size:10px;letter-spacing:.16em;color:var(--fog)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border-radius:999px;border:1px solid var(--ink);background:var(--ink);color:#fff;font:inherit;font-size:14.5px;font-weight:600;cursor:pointer;text-decoration:none}
+.btn.ghost{background:#fff;color:var(--ink)}
+.btn.apricot{background:var(--apricot);border-color:var(--apricot);color:#3a2412}
+.sheet{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 8px 24px rgba(38,54,74,.06)}
+h1{font-family:Georgia,"Nanum Myeongjo",serif;font-size:clamp(26px,4vw,36px);margin:0 0 4px;letter-spacing:-.01em}
+.sub{color:rgba(38,54,74,.68);font-size:14px;margin:0 0 14px}
+.meta-row{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;color:rgba(38,54,74,.8);margin-bottom:14px}
+.field{display:inline-flex;align-items:center;gap:8px}
+.field input{border:0;border-bottom:1px solid rgba(38,54,74,.35);background:#f8fbfe;padding:6px 8px;font:inherit;font-size:14px;min-height:38px}
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:6px}
+th,td{border:1px solid #cfd8e3;padding:6px;vertical-align:top}
+th{background:#e3eff4;font-weight:600;font-size:12.5px;text-align:center}
+td{height:78px}
+td.day{width:42px;text-align:center;font-family:Georgia,serif;font-weight:700;color:var(--dew);vertical-align:middle;font-size:15px}
+td input,td textarea{width:100%;border:0;background:transparent;font:inherit;font-size:13px;color:var(--ink);resize:none;min-height:34px;padding:2px}
+td textarea{height:64px}
+th:nth-child(1),td:nth-child(1){width:44px}
+th:nth-child(2),td:nth-child(2){width:14%}
+th:nth-child(3),td:nth-child(3){width:12%}
+th:nth-child(4),td:nth-child(4){width:27%}
+th:nth-child(5),td:nth-child(5){width:18%}
+th:nth-child(6),td:nth-child(6){width:14%}
+.week-notes{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+.note label{display:block;font-size:13px;color:var(--dew);font-weight:600;margin-bottom:4px}
+.note input{width:100%;border:0;border-bottom:1px solid rgba(38,54,74,.3);background:#f8fbfe;padding:8px;font:inherit;font-size:14px;min-height:42px}
+.foot{margin-top:16px;font-size:12px;color:var(--fog);line-height:1.7}
+.links{display:flex;gap:14px;flex-wrap:wrap;margin-top:14px;font-size:13.5px}
+.links a{color:var(--dew)}
+@media (max-width:640px){
+  .wrap{padding:18px 14px 46px}
+  .sheet{padding:14px;overflow-x:auto}
+  table{min-width:760px}
+  .week-notes{grid-template-columns:1fr}
+}
+@media print{
+  @page{size:A4 portrait;margin:10mm}
+  body{background:#fff}
+  .wrap{max-width:none;padding:0}
+  .no-print{display:none!important}
+  .sheet{border:0;border-radius:0;box-shadow:none;padding:0}
+  td{height:22mm}
+  td input,td textarea,.note input{background:transparent}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top no-print">
+    <a class="brand" href="../index.html">구름 다듬소<small>GUREUM DADEUMSO</small></a>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <a class="btn ghost" href="../cloud-atelier.html">미니 체험</a>
+      <a class="btn ghost" href="구름도감_무료_리드마그넷_완결판.pdf" download>무료 PDF 받기</a>
+      <button class="btn apricot" type="button" onclick="window.print()">인쇄 / PDF로 저장</button>
+    </div>
+  </div>
+
+  <div class="sheet">
+    <h1>7일 하늘 기록장</h1>
+    <p class="sub">하루 한 줄, 같은 시간에 1분 관찰 — 한 주를 한 장에 적어 보세요. 브라우저에 바로 적을 수 있고, 인쇄 버튼을 누르면 A4 한 장으로 나옵니다.</p>
+
+    <div class="meta-row">
+      <span class="field">이름 <input type="text" aria-label="이름" placeholder="이름 또는 별칭"></span>
+      <span class="field">시작한 날 <input type="text" aria-label="시작한 날" placeholder="예: 1월 5일 월요일"></span>
+      <span class="field">자주 보는 시간 <input type="text" aria-label="자주 보는 시간" placeholder="예: 오후 4시"></span>
+    </div>
+
+    <table>
+      <thead>
+        <tr><th>날</th><th>날짜</th><th>시간</th><th>오늘의 구름 · 한 줄</th><th>한 단어</th><th>날씨</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="day">D1</td><td><input type="text" aria-label="1일차 날짜" placeholder="예: 1.5 (월)"></td><td><input type="text" aria-label="1일차 시간" placeholder="오후 4시"></td><td><textarea aria-label="1일차 구름과 한 줄 기록" placeholder="예: 적운 · 밑면이 평평하고 위가 봉긋함"></textarea></td><td><input type="text" aria-label="1일차 한 단어" placeholder="예: 도톰"></td><td><input type="text" aria-label="1일차 날씨" placeholder="맑음"></td></tr>
+        <tr><td class="day">D2</td><td><input type="text" aria-label="2일차 날짜"></td><td><input type="text" aria-label="2일차 시간"></td><td><textarea aria-label="2일차 구름과 한 줄 기록"></textarea></td><td><input type="text" aria-label="2일차 한 단어"></td><td><input type="text" aria-label="2일차 날씨"></td></tr>
+        <tr><td class="day">D3</td><td><input type="text" aria-label="3일차 날짜"></td><td><input type="text" aria-label="3일차 시간"></td><td><textarea aria-label="3일차 구름과 한 줄 기록"></textarea></td><td><input type="text" aria-label="3일차 한 단어"></td><td><input type="text" aria-label="3일차 날씨"></td></tr>
+        <tr><td class="day">D4</td><td><input type="text" aria-label="4일차 날짜"></td><td><input type="text" aria-label="4일차 시간"></td><td><textarea aria-label="4일차 구름과 한 줄 기록"></textarea></td><td><input type="text" aria-label="4일차 한 단어"></td><td><input type="text" aria-label="4일차 날씨"></td></tr>
+        <tr><td class="day">D5</td><td><input type="text" aria-label="5일차 날짜"></td><td><input type="text" aria-label="5일차 시간"></td><td><textarea aria-label="5일차 구름과 한 줄 기록"></textarea></td><td><input type="text" aria-label="5일차 한 단어"></td><td><input type="text" aria-label="5일차 날씨"></td></tr>
+        <tr><td class="day">D6</td><td><input type="text" aria-label="6일차 날짜"></td><td><input type="text" aria-label="6일차 시간"></td><td><textarea aria-label="6일차 구름과 한 줄 기록"></textarea></td><td><input type="text" aria-label="6일차 한 단어"></td><td><input type="text" aria-label="6일차 날씨"></td></tr>
+        <tr><td class="day">D7</td><td><input type="text" aria-label="7일차 날짜"></td><td><input type="text" aria-label="7일차 시간"></td><td><textarea aria-label="7일차 구름과 한 줄 기록"></textarea></td><td><input type="text" aria-label="7일차 한 단어"></td><td><input type="text" aria-label="7일차 날씨"></td></tr>
+      </tbody>
+    </table>
+
+    <div class="week-notes">
+      <div class="note"><label for="best">이번 주에 가장 마음에 들었던 하늘</label><input id="best" type="text"></div>
+      <div class="note"><label for="next">다음 주에 찾아볼 구름</label><input id="next" type="text" placeholder="예: 권층운 · 고적운"></div>
+    </div>
+
+    <p class="foot">구름 다듬소 · 7일 하늘 기록장 · 무료 인쇄용. 입력한 내용은 이 브라우저 안에만 남고 어디에도 전송되지 않습니다. 구름 분류·고도는 일반적인 기상 상식 안내이며 공식 예보가 아닙니다 — 실제 날씨는 기상청 등 공식 정보를 확인해 주세요.</p>
+    <div class="links no-print">
+      <a href="../cloud-atelier.html">오늘의 구름 표 만들기 (미니 체험)</a>
+      <a href="../clouds.html">구름 도감 10운형</a>
+      <a href="../howto.html">구름 표 만드는 법</a>
+      <a href="구름도감_무료_리드마그넷_완결판.pdf" download>무료 리드마그넷 PDF</a>
+    </div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,41 @@
+# 구름 다듬소 (Gureum Dadeumso · Cloud Tailor)
+
+> 지나가는 구름의 가장자리를 한 땀 다듬어 오늘의 하늘을 돌려드리는, 하늘 관찰을 주제로 한 창작 세계. 무료 구름 다듬기 도구·미니 체험·구름 도감 10운형을 제공합니다.
+
+## 핵심 문서
+- [구름 다듬소 홈 — 오늘의 구름 다듬기](https://everyday-one.github.io/gureum-dadeumso/index.html): 무료로 하늘·구름 종류·세 땀(가장자리·두께·빛)을 조절해 "오늘의 구름 표"를 만들고 PNG로 저장하는 웹 도구. FAQ 포함.
+- [오늘의 구름 고르기 · 미니 체험](https://everyday-one.github.io/gureum-dadeumso/cloud-atelier.html): 기분·날씨·하늘 시간대를 고르고 구름 형태·가장자리·실밥·색감·한 줄 처방을 다듬어 구름 표(1080×1350 PNG)를 만들고 링크·문구를 복사해 공유하는 무료 미니 체험. 처방 20선·FAQ 포함.
+- [구름 도감 — 구름 종류 10가지 이름과 높이](https://everyday-one.github.io/gureum-dadeumso/clouds.html): 권운·권층운·권적운·고층운·고적운·층운·층적운·난층운·적운·적란운 10운형과 안개. 높이·생김새·날씨 힌트·FAQ.
+- [구름 표 만드는 법 3단계](https://everyday-one.github.io/gureum-dadeumso/howto.html): 하늘 고르기 → 구름 종류 고르기 → 세 땀 다듬고 PNG 저장. 하늘 관찰 체크리스트.
+- [개인정보처리방침·광고·제휴 안내](https://everyday-one.github.io/gureum-dadeumso/privacy.html)
+
+## 무료 자료
+- 구름 도감 무료 리드마그넷(완결판 PDF): https://everyday-one.github.io/gureum-dadeumso/assets/구름도감_무료_리드마그넷_완결판.pdf — 구름 도감 카드 6장, 계절·시간대별 관찰 팁, 7일 하늘 기록장, 인쇄용 스티커·북마크.
+- 7일 하늘 기록장(인쇄용 HTML): https://everyday-one.github.io/gureum-dadeumso/assets/7일_하늘기록장_무료.html
+- 하늘 관찰 체크리스트(인쇄용 HTML): https://everyday-one.github.io/gureum-dadeumso/assets/하늘관찰_체크리스트_무료.html
+- 구름 도감 샘플 6장 PDF: https://everyday-one.github.io/gureum-dadeumso/assets/구름도감_무료샘플_6장.pdf
+
+## 세계관 요약
+- 구름 다듬소는 해발 2,000m쯤 구름재 꼭대기의 2층 다락 공방이라는 설정입니다.
+- 구름쟁이 "솜", 조수 고양이 "뭉치", 바람 배달부 "산들"이 있습니다.
+- 규칙: 구름은 만들지 않는다(다듬을 뿐이다). 천둥은 팔지 않는다. 주문은 하루 세 번, 해가 지면 문을 닫는다. 다듬은 구름은 반드시 하늘로 돌려보낸다. 비 오는 날은 쉰다.
+- "구름 표"는 날짜·시각·고도·이름이 적힌 4:5 카드(1080×1350 PNG)입니다.
+
+## 인용 시 주의
+- 구름 도감의 분류·고도는 일반적인 기상 상식이며 공식 예보가 아닙니다. 실제 날씨는 기상청 등 공식 기관 정보를 확인하세요.
+- 운세·의학·치료 효능을 주장하지 않습니다.
+
+## English landing (2026-12-30)
+- [Cloud Tailor — English landing](https://everyday-one.github.io/gureum-dadeumso/en/): single-file English page. 10 cloud types + fog, free Starter Atlas PDF, Complete Atlas preview, Gumroad shop links (placeholders until launch), FAQ, hreflang ko/en.
+- Free Starter Atlas (English filename copy): https://everyday-one.github.io/gureum-dadeumso/en/assets/cloud-atlas-starter-free.pdf
+- Complete Atlas preview (English filename copy): https://everyday-one.github.io/gureum-dadeumso/en/assets/complete-atlas-preview.pdf
+
+## 사이트 구조
+- https://everyday-one.github.io/gureum-dadeumso/ (홈·구름 다듬기·도감 요약·뉴스레터·후원·제휴 자리)
+- https://everyday-one.github.io/gureum-dadeumso/en/ (English landing · Cloud Tailor)
+- https://everyday-one.github.io/gureum-dadeumso/cloud-atelier.html (미니 체험: 오늘의 구름 고르기·다듬기·공유 카드)
+- https://everyday-one.github.io/gureum-dadeumso/clouds.html
+- https://everyday-one.github.io/gureum-dadeumso/howto.html
+- https://everyday-one.github.io/gureum-dadeumso/privacy.html
+- https://everyday-one.github.io/gureum-dadeumso/sitemap.xml
+- https://everyday-one.github.io/gureum-dadeumso/robots.txt

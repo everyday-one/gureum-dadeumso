@@ -1,0 +1,16 @@
+# 구름 다듬소 · robots.txt
+User-agent: *
+Allow: /
+Disallow: /assets/*.pdf$
+
+# 검색 로봇(Googlebot, 네이버 Yeti, Bingbot 등) 허용. 광고 크롤러 차단 금지.
+User-agent: Mediapartners-Google
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+Sitemap: https://everyday-one.github.io/gureum-dadeumso/sitemap.xml

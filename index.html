@@ -1,0 +1,686 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>구름 다듬소 — 오늘의 구름을 한 땀 다듬는 곳 | 구름 다듬기·구름 도감</title>
+<meta name="description" content="지나가는 구름의 가장자리를 한 땀 다듬어 오늘의 하늘을 돌려드립니다. 무료로 오늘의 구름을 다듬고 구름 표를 받아 보세요. 구름 종류 10가지 구름 도감도 함께합니다.">
+<meta name="theme-color" content="#EAF2FA">
+<link rel="canonical" href="https://everyday-one.github.io/gureum-dadeumso/">
+<link rel="alternate" hreflang="ko" href="https://everyday-one.github.io/gureum-dadeumso/">
+<link rel="alternate" hreflang="en" href="https://everyday-one.github.io/gureum-dadeumso/en/">
+<link rel="alternate" hreflang="x-default" href="https://everyday-one.github.io/gureum-dadeumso/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="구름 다듬소">
+<meta property="og:title" content="구름 다듬소 — 오늘의 구름을 한 땀 다듬는 곳">
+<meta property="og:description" content="오늘의 구름을 다듬어 구름 표로 받아 가세요. 구름 도감 10운형과 하늘 관찰 노트가 함께합니다.">
+<meta property="og:url" content="https://everyday-one.github.io/gureum-dadeumso/">
+<meta property="og:image" content="https://everyday-one.github.io/gureum-dadeumso/assets/og_cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="구름 다듬소 — 오늘의 구름을 한 땀 다듬는 곳">
+<meta name="twitter:description" content="무료 구름 다듬기 · 구름 도감 10운형 · 구름 표">
+<meta name="twitter:image" content="https://everyday-one.github.io/gureum-dadeumso/assets/og_cover.png">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23EAF2FA'/%3E%3Cpath d='M18 42c-6 0-10-4-10-9s4-9 10-9c1-7 7-12 14-12 8 0 14 6 15 14 6 0 10 4 10 9s-4 9-10 9z' fill='%23fff' stroke='%2326364A' stroke-opacity='.2' stroke-width='1.5'/%3E%3Cpath d='M16 41c10 4 22 4 32 0' fill='none' stroke='%235C9EAD' stroke-width='2' stroke-linecap='round' stroke-dasharray='3 4'/%3E%3C/svg%3E">
+<style>
+:root{
+  --morning:#EAF2FA; --cloud:#FFFFFF; --ink:#26364A; --apricot:#F2A46B; --dew:#5C9EAD;
+  --fog:#9AA8B8; --night:#1E2A44; --line:rgba(38,54,74,.14); --soft:rgba(38,54,74,.06);
+  --sans: system-ui, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Noto Sans CJK KR", sans-serif;
+  --serif: Georgia, "Nanum Myeongjo", "Noto Serif CJK KR", "AppleMyungjo", serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--morning);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.72;letter-spacing:-.01em;word-break:keep-all;overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+img,svg,canvas{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-999px}
+:focus-visible{outline:2px solid var(--dew);outline-offset:3px;border-radius:6px}
+
+/* header */
+header.site{position:sticky;top:0;z-index:30;background:rgba(234,242,250,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--serif);font-weight:700;font-size:19px;letter-spacing:.01em}
+.brand svg{width:30px;height:30px;flex:none}
+.brand small{display:block;font-family:var(--sans);font-weight:500;font-size:10px;letter-spacing:.18em;color:var(--fog);line-height:1}
+.navlinks{display:flex;gap:22px;font-size:14.5px;color:rgba(38,54,74,.82)}
+.navlinks a{text-decoration:none;padding:6px 0;border-bottom:1px solid transparent}
+.navlinks a:hover{border-bottom-color:var(--ink)}
+.menu-btn{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 12px;font:inherit;font-size:13px}
+
+/* hero */
+.hero{position:relative;padding:56px 0 26px;overflow:hidden}
+.hero .cloud-bg{position:absolute;inset:0;pointer-events:none;z-index:0}
+.hero .inner{position:relative;z-index:1;max-width:760px}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;letter-spacing:.16em;color:var(--dew);font-weight:700;text-transform:uppercase}
+h1{font-family:var(--serif);font-size:clamp(30px,4.4vw,52px);line-height:1.24;margin:14px 0 14px;letter-spacing:-.02em}
+.lead{font-size:clamp(15.5px,1.5vw,18px);color:rgba(38,54,74,.82);margin:0 0 24px;max-width:620px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;border:1px solid var(--ink);background:var(--ink);color:#fff;font:inherit;font-size:15px;font-weight:600;text-decoration:none;cursor:pointer;transition:transform .15s ease,background .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn.ghost{background:#fff;color:var(--ink)}
+.btn.apricot{background:var(--apricot);border-color:var(--apricot);color:#3a2412}
+.btn.small{min-height:40px;padding:0 16px;font-size:14px}
+.btn[disabled]{opacity:.55;cursor:not-allowed}
+.hero-note{margin-top:16px;font-size:13px;color:var(--fog)}
+
+/* floating clouds */
+.fc{position:absolute;border-radius:999px;background:#fff;opacity:.7;filter:blur(1px);animation:drift linear infinite}
+@keyframes drift{from{transform:translateX(-12vw)}to{transform:translateX(112vw)}}
+@media (prefers-reduced-motion: reduce){.fc,.ticker{animation:none!important}}
+
+/* section basics */
+section{padding:46px 0;border-top:1px solid var(--line)}
+section:first-of-type{border-top:0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+h2{font-family:var(--serif);font-size:clamp(22px,2.6vw,32px);margin:0;letter-spacing:-.01em;line-height:1.3}
+h3{font-size:18px;margin:0 0 6px}
+.sub{color:rgba(38,54,74,.72);margin:6px 0 0;font-size:14.5px}
+.more{font-size:14px;color:var(--dew);text-decoration:none;white-space:nowrap}
+.more:hover{text-decoration:underline}
+
+/* atelier */
+.atelier{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:28px;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px}
+.step{margin-bottom:18px}
+.step:last-child{margin-bottom:0}
+.step-label{display:flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.08em;color:var(--dew);margin-bottom:8px}
+.step-label i{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--dew);color:#fff;font-style:normal;font-size:11px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{appearance:none;border:1px solid var(--line);background:#f8fbfe;border-radius:999px;min-height:42px;padding:0 16px;font:inherit;font-size:14px;cursor:pointer;color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.sliders{display:grid;gap:12px}
+.slider-row{display:grid;grid-template-columns:76px 1fr 44px;align-items:center;gap:10px;font-size:13.5px;color:rgba(38,54,74,.8)}
+input[type=range]{width:100%;accent-color:var(--dew);height:32px}
+.val{text-align:right;font-variant-numeric:tabular-nums;color:var(--ink);font-weight:600}
+.text-input{width:100%;min-height:44px;border:1px solid var(--line);border-radius:10px;padding:0 12px;font:inherit;font-size:14.5px;background:#f8fbfe;color:var(--ink)}
+.card-stage{position:sticky;top:84px}
+.card-frame{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;box-shadow:0 8px 24px rgba(38,54,74,.06)}
+#cloudCard{width:100%;height:auto;border-radius:10px}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px;font-size:13px;color:var(--fog)}
+.card-actions{display:grid;grid-template-columns:1fr auto;gap:8px;margin-top:12px}
+.dl-note{font-size:12px;color:var(--fog);margin-top:8px}
+
+/* dictionary */
+.dict-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.dcard{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;text-decoration:none;display:flex;flex-direction:column;gap:4px;min-height:150px}
+.dcard:hover{border-color:var(--dew)}
+.dcard .band{font-size:11.5px;letter-spacing:.06em;color:var(--dew);font-weight:700}
+.dcard strong{font-size:16.5px}
+.dcard em{font-style:normal;font-size:12px;color:var(--fog)}
+.dcard p{margin:4px 0 0;font-size:13.5px;color:rgba(38,54,74,.78);line-height:1.6}
+.table-scroll{overflow-x:auto;margin-top:16px}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:14px;min-width:560px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:rgba(92,158,173,.08);font-size:13px;letter-spacing:.02em}
+tr:last-child td{border-bottom:0}
+
+/* letters / newsletter */
+.letters{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,380px);gap:28px;align-items:start}
+.letter-sample{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}
+.letter-sample p{margin:0 0 10px;font-size:14.5px}
+.letter-sample .sig{color:var(--fog);font-size:13px;margin:0}
+.form-note{font-size:12.5px;color:var(--fog);margin-top:8px}
+.fake-form{display:flex;gap:8px;flex-wrap:wrap}
+.fake-form input{flex:1 1 180px;min-height:46px;border:1px solid var(--line);border-radius:10px;padding:0 12px;font:inherit;font-size:14.5px;background:#f8fbfe}
+.msg{min-height:20px;font-size:13px;color:var(--dew);margin-top:8px}
+
+/* slots */
+.slot{border:1.5px dashed rgba(38,54,74,.22);border-radius:12px;background:rgba(255,255,255,.55);display:grid;place-items:center;text-align:center;color:var(--fog);font-size:12.5px;padding:10px}
+.slot b{display:block;color:rgba(38,54,74,.55);font-weight:600;font-size:12px;letter-spacing:.06em}
+.slot-ad-top{min-height:96px;margin:8px 0 0}
+.slot-ad-inline{min-height:120px;margin:22px 0}
+.slot-ad-foot{min-height:90px;margin-top:20px}
+.support-box{background:linear-gradient(135deg,#fff 0%,#fff7ee 100%);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.support-box p{margin:4px 0 0;font-size:14px;color:rgba(38,54,74,.78)}
+.aff-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.aff{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;text-decoration:none;font-size:14.5px;display:flex;flex-direction:column;gap:6px}
+.aff small{color:var(--fog);font-size:12px}
+.aff-tag{display:inline-block;align-self:flex-start;font-size:11px;color:var(--fog);border:1px solid var(--line);border-radius:999px;padding:2px 8px}
+
+/* footer */
+footer.site{border-top:1px solid var(--line);padding:34px 0 46px;font-size:13px;color:rgba(38,54,74,.68)}
+.foot-grid{display:flex;gap:24px;justify-content:space-between;flex-wrap:wrap}
+.foot-links{display:flex;gap:16px;flex-wrap:wrap}
+.foot-links a{text-decoration:none}
+.foot-links a:hover{text-decoration:underline}
+.fineprint{margin-top:18px;font-size:12px;color:var(--fog);line-height:1.7}
+
+@media (max-width: 980px){
+  .atelier,.letters{grid-template-columns:1fr}
+  .card-stage{position:static}
+  .dict-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width: 640px){
+  .wrap{padding:0 18px}
+  .navlinks{display:none}
+  .menu-btn{display:inline-flex}
+  .nav.open .navlinks{display:flex;position:absolute;left:0;right:0;top:64px;background:#fff;border-bottom:1px solid var(--line);padding:12px 18px;flex-direction:column;gap:6px}
+  .nav{position:relative}
+  .hero{padding:36px 0 18px}
+  .cta-row .btn{flex:1 1 100%}
+  .dict-grid{grid-template-columns:1fr}
+  .aff-grid{grid-template-columns:1fr}
+  .card-actions{grid-template-columns:1fr}
+  section{padding:34px 0}
+  .panel{padding:16px}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://everyday-one.github.io/gureum-dadeumso/#website",
+      "name":"구름 다듬소",
+      "alternateName":"Gureum Dadeumso",
+      "url":"https://everyday-one.github.io/gureum-dadeumso/",
+      "inLanguage":"ko",
+      "description":"지나가는 구름의 가장자리를 한 땀 다듬어 오늘의 하늘을 돌려드리는 하늘 관찰 공방. 무료 구름 다듬기와 구름 도감 10운형."
+    },
+    {
+      "@type":"WebApplication",
+      "@id":"https://everyday-one.github.io/gureum-dadeumso/#app",
+      "name":"오늘의 구름 다듬기",
+      "url":"https://everyday-one.github.io/gureum-dadeumso/",
+      "applicationCategory":"DesignApplication",
+      "operatingSystem":"Any (Web browser)",
+      "isAccessibleForFree":true,
+      "inLanguage":"ko",
+      "description":"하늘과 구름 종류를 고르고 가장자리·두께·빛을 조절해 오늘의 구름 표를 만들어 PNG로 저장하는 무료 웹 도구.",
+      "offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}
+    },
+    {
+      "@type":"FAQPage",
+      "@id":"https://everyday-one.github.io/gureum-dadeumso/#faq",
+      "mainEntity":[
+        {"@type":"Question","name":"구름 다듬기는 무료인가요?","acceptedAnswer":{"@type":"Answer","text":"네. 하늘과 구름 종류를 고르고 세 가지 손질을 조절해 오늘의 구름 표를 만드는 도구는 무료이며, 만든 구름 표는 PNG 이미지로 저장할 수 있습니다."}},
+        {"@type":"Question","name":"구름을 새로 만들어 주나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 구름 다듬소는 구름을 만들지 않습니다. 이미 지나가는 구름의 가장자리와 두께, 빛만 조금 다듬어 오늘의 하늘로 돌려보낸다는 설정입니다."}},
+        {"@type":"Question","name":"구름 종류는 몇 가지인가요?","acceptedAnswer":{"@type":"Answer","text":"기상학에서 쓰는 표준 구름 분류는 10운형(권운, 권층운, 권적운, 고층운, 고적운, 층운, 층적운, 난층운, 적운, 적란운)이며, 여기에 안개를 더해 소개합니다."}},
+        {"@type":"Question","name":"구름 도감 정보는 공식 예보인가요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 구름 도감은 일반적인 기상 상식 안내이며, 실제 날씨와 예보는 기상청 등 공식 기관의 정보를 확인해 주세요."}}
+      ]
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://everyday-one.github.io/gureum-dadeumso/#org",
+      "name":"구름 다듬소",
+      "url":"https://everyday-one.github.io/gureum-dadeumso/",
+      "description":"하늘 관찰 크래프트 공방 콘텐츠 브랜드"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<header class="site">
+  <div class="wrap">
+    <nav class="nav" id="nav" aria-label="주요 메뉴">
+      <a class="brand" href="./index.html" aria-label="구름 다듬소 홈">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#EAF2FA"/><path d="M18 42c-6 0-10-4-10-9s4-9 10-9c1-7 7-12 14-12 8 0 14 6 15 14 6 0 10 4 10 9s-4 9-10 9z" fill="#fff" stroke="#26364A" stroke-opacity=".2" stroke-width="1.5"/><path d="M16 41c10 4 22 4 32 0" fill="none" stroke="#5C9EAD" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 4"/></svg>
+        <span>구름 다듬소<small>GUREUM DADEUMSO</small></span>
+      </a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">메뉴</button>
+      <div class="navlinks">
+        <a href="#atelier">구름 다듬기</a>
+        <a href="clouds.html">구름 도감</a>
+        <a href="howto.html">다듬는 법</a>
+        <a href="cloud-atelier.html">미니 체험</a>
+        <a href="#letters">구름 편지</a>
+        <a href="#support">이슬 한 방울</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle" style="border-top:0">
+    <div class="cloud-bg" aria-hidden="true">
+      <span class="fc" style="width:160px;height:48px;top:18%;animation-duration:46s;animation-delay:-8s"></span>
+      <span class="fc" style="width:90px;height:30px;top:62%;opacity:.5;animation-duration:62s;animation-delay:-30s"></span>
+      <span class="fc" style="width:220px;height:60px;top:78%;opacity:.4;animation-duration:80s;animation-delay:-50s"></span>
+    </div>
+    <div class="wrap inner">
+      <span class="kicker">하늘 관찰 공방 · 구름재 2층 다락</span>
+      <h1 id="heroTitle">오늘의 구름을<br>한 땀 다듬어 드립니다.</h1>
+      <p class="lead">구름은 만들지 않습니다. 지나가는 구름의 가장자리와 두께, 빛만 조금 다듬어 오늘의 하늘로 돌려보내지요. 하늘을 고르고 세 땀을 놓으면, 오늘의 <strong>구름 표</strong> 한 장이 손에 남습니다.</p>
+      <div class="cta-row">
+        <a class="btn apricot" href="#atelier">오늘의 구름 다듬기 시작</a>
+        <a class="btn ghost" href="clouds.html">구름 도감 10운형 보기</a>
+      </div>
+      <p class="hero-note">무료 · 설치 없음 · 로그인 없음 · 만든 구름 표는 내 브라우저 안에서만 그려집니다.</p>
+    </div>
+  </section>
+
+  <!-- 광고 슬롯: 상단 리더보드 -->
+  <div class="wrap">
+    <div class="slot slot-ad-top" data-slot="adsense-top" role="complementary" aria-label="광고 자리(상단)">
+      <span><b>광고 슬롯 · 상단 리더보드</b>애드센스 승인 후 코드 삽입 자리 (PC 728×90 / 모바일 320×100)</span>
+    </div>
+  </div>
+
+  <!-- ATELIER -->
+  <section id="atelier" aria-labelledby="atelierTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">오늘의 구름 다듬기</span>
+          <h2 id="atelierTitle">세 땀이면 충분합니다</h2>
+          <p class="sub">① 하늘을 고르고 ② 구름 종류를 고르고 ③ 가장자리·두께·빛을 다듬으면 오늘의 구름 표가 완성됩니다.</p>
+        </div>
+        <a class="more" href="cloud-atelier.html">오늘의 구름 고르기 · 미니 체험 →</a>
+      </div>
+
+      <div class="atelier">
+        <div class="panel">
+          <div class="step">
+            <div class="step-label"><i>1</i> 오늘의 하늘</div>
+            <div class="chips" id="skyChips" role="group" aria-label="하늘 선택">
+              <button class="chip" type="button" data-sky="morning" aria-pressed="true">아침</button>
+              <button class="chip" type="button" data-sky="noon" aria-pressed="false">한낮</button>
+              <button class="chip" type="button" data-sky="sunset" aria-pressed="false">노을</button>
+              <button class="chip" type="button" data-sky="night" aria-pressed="false">밤</button>
+            </div>
+          </div>
+
+          <div class="step">
+            <div class="step-label"><i>2</i> 구름 종류</div>
+            <div class="chips" id="typeChips" role="group" aria-label="구름 종류 선택">
+              <button class="chip" type="button" data-type="cirrus" aria-pressed="false">권운</button>
+              <button class="chip" type="button" data-type="cumulus" aria-pressed="true">적운</button>
+              <button class="chip" type="button" data-type="stratus" aria-pressed="false">층운</button>
+              <button class="chip" type="button" data-type="cumulonimbus" aria-pressed="false">적란운</button>
+            </div>
+          </div>
+
+          <div class="step">
+            <div class="step-label"><i>3</i> 세 땀 다듬기</div>
+            <div class="sliders">
+              <label class="slider-row"><span>한 땀 · 가장자리</span><input id="edge" type="range" min="0" max="100" value="45" aria-label="가장자리 다듬기"><span class="val" id="edgeVal">45</span></label>
+              <label class="slider-row"><span>두 땀 · 두께</span><input id="thick" type="range" min="0" max="100" value="55" aria-label="두께 다듬기"><span class="val" id="thickVal">55</span></label>
+              <label class="slider-row"><span>세 땀 · 빛</span><input id="light" type="range" min="0" max="100" value="50" aria-label="빛 다듬기"><span class="val" id="lightVal">50</span></label>
+            </div>
+          </div>
+
+          <div class="step">
+            <div class="step-label"><i>4</i> 주문서 (선택)</div>
+            <label for="order" class="sub" style="display:block;margin:0 0 6px">오늘 하늘에 한 줄 남기고 싶다면 (30자까지)</label>
+            <input class="text-input" id="order" type="text" maxlength="30" placeholder="예: 퇴근길에 한 번 보려고요" autocomplete="off">
+          </div>
+        </div>
+
+        <div class="card-stage">
+          <div class="card-frame">
+            <canvas id="cloudCard" width="1080" height="1350" role="img" aria-label="오늘의 구름 표 미리보기"></canvas>
+            <div class="card-meta"><span id="cardName" aria-live="polite">오후 두 시 · 도톰한 적운</span><span id="cardAlt">고도 1,000~2,000m</span></div>
+            <div class="card-actions">
+              <button class="btn small" id="downloadBtn" type="button">구름 표 PNG로 저장</button>
+              <button class="btn small ghost" id="resetBtn" type="button">다시 다듬기</button>
+            </div>
+            <p class="dl-note">이미지는 이 브라우저에서 그려지며 서버로 전송되지 않습니다. 상업적 재판매 외의 개인 사용·공유는 자유롭게.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="slot slot-ad-inline" data-slot="adsense-inline" role="complementary" aria-label="광고 자리(본문 중간)">
+        <span><b>광고 슬롯 · 인아티클</b>도감·하우투 본문 사이 삽입 자리 (반응형 336×280)</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- DICTIONARY -->
+  <section id="dictionary" aria-labelledby="dictTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">구름 도감 · 10운형</span>
+          <h2 id="dictTitle">하늘에 뜨는 구름, 이름은 열 가지</h2>
+          <p class="sub">기상학에서 쓰는 표준 구름 분류(10운형)를 한 장씩 정리했습니다. 각 카드를 누르면 자세한 이야기를 볼 수 있습니다.</p>
+        </div>
+        <a class="more" href="clouds.html">구름 도감 전체 보기 →</a>
+      </div>
+
+      <div class="dict-grid">
+        <a class="dcard" href="clouds.html#cirrus"><span class="band">상층운 · 5~13km</span><strong>권운</strong><em>Cirrus · Ci</em><p>얼음 결정으로 된 새털 같은 흰 줄무늬. 맑은 날 높은 하늘에 뜹니다.</p></a>
+        <a class="dcard" href="clouds.html#cirrostratus"><span class="band">상층운 · 5~13km</span><strong>권층운</strong><em>Cirrostratus · Cs</em><p>하늘을 얇은 막처럼 덮어 달무리를 만들기도 합니다.</p></a>
+        <a class="dcard" href="clouds.html#cirrocumulus"><span class="band">상층운 · 5~13km</span><strong>권적운</strong><em>Cirrocumulus · Cc</em><p>작은 조각이 물결처럼 늘어선 구름. '물결 구름'이라 부르기도 합니다.</p></a>
+        <a class="dcard" href="clouds.html#altostratus"><span class="band">중층운 · 2~7km</span><strong>고층운</strong><em>Altostratus · As</em><p>하늘을 회색 막처럼 덮는 두꺼운 베일. 해가 흐릿하게 비칩니다.</p></a>
+        <a class="dcard" href="clouds.html#altocumulus"><span class="band">중층운 · 2~7km</span><strong>고적운</strong><em>Altocumulus · Ac</em><p>양떼처럼 무리 지은 흰 조각. '양떼 구름'의 대표입니다.</p></a>
+        <a class="dcard" href="clouds.html#stratus"><span class="band">하층운 · 2km 이하</span><strong>층운</strong><em>Stratus · St</em><p>회색 담요처럼 낮게 깔리는 구름. 이슬비가 내리기도 합니다.</p></a>
+        <a class="dcard" href="clouds.html#stratocumulus"><span class="band">하층운 · 2km 이하</span><strong>층적운</strong><em>Stratocumulus · Sc</em><p>큰 덩어리가 줄지어 깔린 구름. 해 질 무렵 노을이 잘 물듭니다.</p></a>
+        <a class="dcard" href="clouds.html#nimbostratus"><span class="band">하층운 · 2km 이하</span><strong>난층운</strong><em>Nimbostratus · Ns</em><p>두껍고 어두운 비구름. 오랜 시간 꾸준히 비나 눈을 내립니다.</p></a>
+        <a class="dcard" href="clouds.html#cumulus"><span class="band">수직 발달 · 1~2km</span><strong>적운</strong><em>Cumulus · Cu</em><p>솜사탕처럼 봉긋한 구름. 맑은 날 오후에 가장 흔합니다.</p></a>
+        <a class="dcard" href="clouds.html#cumulonimbus"><span class="band">수직 발달 · 1~12km</span><strong>적란운</strong><em>Cumulonimbus · Cb</em><p>하늘 높이 솟은 큰 구름. 소나기·천둥을 동반할 수 있습니다.</p></a>
+      </div>
+
+      <div class="table-scroll">
+        <table>
+          <caption class="sub" style="text-align:left;padding:8px 0">구름 높이별 분류 요약 (일반적인 고도 기준)</caption>
+          <thead><tr><th>층</th><th>높이(대략)</th><th>구름</th><th>한 줄 특징</th></tr></thead>
+          <tbody>
+            <tr><td>상층운</td><td>5~13km</td><td>권운·권층운·권적운</td><td>얼음 결정, 얇고 흰 무늬</td></tr>
+            <tr><td>중층운</td><td>2~7km</td><td>고층운·고적운</td><td>물방울과 얼음 결정이 섞임</td></tr>
+            <tr><td>하층운</td><td>2km 이하</td><td>층운·층적운·난층운</td><td>낮게 깔리고 회색빛</td></tr>
+            <tr><td>수직 발달운</td><td>1~12km</td><td>적운·적란운</td><td>위아래로 크게 자람</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="sub" style="margin-top:10px">※ 고도는 계절·위도·기단에 따라 달라지는 대략적인 범위입니다. 실제 날씨는 기상청 공식 정보를 확인해 주세요.</p>
+    </div>
+  </section>
+
+  <!-- LETTERS -->
+  <section id="letters" aria-labelledby="lettersTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">구름 편지 · 뉴스레터</span>
+          <h2 id="lettersTitle">이번 주, 하늘에 뜬 구름 한 편</h2>
+          <p class="sub">월 2회, 짧은 구름 이야기와 이번 주의 구름 표를 보내드립니다. 언제든 그만받을 수 있어요.</p>
+        </div>
+      </div>
+      <div class="letters">
+        <div class="letter-sample">
+          <p><strong>제1호 · 구름재에서</strong></p>
+          <p>오늘 오후 네 시, 서쪽 창에 적운이 떴습니다. 가장자리가 조금 헝클어져 있어 두 땀만 다듬었지요. 아래는 그날의 구름 표입니다.</p>
+          <p>비 소식은 없습니다. 하늘은 가끔 이렇게 아무 일도 일어나지 않아서 좋습니다.</p>
+          <p class="sig">— 구름쟁이 솜 드림</p>
+        </div>
+        <div>
+          <form class="fake-form" id="letterForm" novalidate>
+            <label class="skip" for="email">이메일 주소</label>
+            <input id="email" type="email" inputmode="email" placeholder="이메일 주소" autocomplete="email">
+            <button class="btn small apricot" type="submit">구름 편지 받기</button>
+          </form>
+          <p class="msg" id="letterMsg" aria-live="polite"></p>
+          <p class="form-note">※ 현재는 데모입니다. 실제 발송은 스티비 무료(스타터) 구독 폼 코드를 이 자리에 붙이면 켜집니다 — <strong>사람 손 필요 구간</strong>. 이 데모는 어떤 정보도 전송·저장하지 않습니다.</p>
+
+          <div class="support-box" id="support" style="margin-top:22px">
+            <div>
+              <strong>이슬 한 방울</strong>
+              <p>음악 대신, 구름 대신. 다듬소의 종이·잉크·하늘 유지비는 후원으로 마련됩니다.</p>
+            </div>
+            <a class="btn small" href="#support" data-slot="donation" data-demo-link="true" aria-disabled="true">후원 버튼 자리 (Buy Me a Coffee)</a>
+          </div>
+          <p class="form-note">※ 후원 링크는 계정 연결 후 실제 주소로 바뀝니다 — <strong>사람 손 필요 구간</strong>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AFFILIATE / SUPPORT SLOTS -->
+  <section id="sky-gear" aria-labelledby="gearTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">하늘을 더 오래 보는 법</span>
+          <h2 id="gearTitle">구름 관찰을 위한 작은 것들</h2>
+          <p class="sub">제휴 링크 자리입니다. 실제 링크·상품은 승인 후 교체됩니다.</p>
+        </div>
+      </div>
+      <div class="aff-grid">
+        <a class="aff" href="#sky-gear" data-slot="affiliate-1" data-demo-link="true" aria-disabled="true"><span class="aff-tag">제휴 자리 · 쿠팡파트너스</span><strong>구름 도감·하늘 관찰 도서</strong><small>구름 이름을 더 알고 싶은 분께 — 도서 제휴 링크 자리(대가성 문구 자동 표시 예정)</small></a>
+        <a class="aff" href="#sky-gear" data-slot="affiliate-2" data-demo-link="true" aria-disabled="true"><span class="aff-tag">제휴 자리 · 브랜드커넥트</span><strong>돗자리·캠핑 매트·쌍안경</strong><small>하늘을 오래 보려면 — 야외 관찰 용품 제휴 링크 자리</small></a>
+      </div>
+      <p class="form-note" style="margin-top:10px">※ 공정거래위원회 표시 지침에 따라 실제 링크에는 "이 포스팅은 쿠팡 파트너스 활동의 일환으로 …" 등 대가성 문구를 함께 표시합니다.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <strong style="font-family:var(--serif);font-size:17px">구름 다듬소</strong>
+        <p style="margin:6px 0 0">지나가는 구름의 가장자리를 한 땀 다듬어, 오늘의 하늘을 돌려드립니다.</p>
+      </div>
+      <div class="foot-links">
+        <a href="clouds.html">구름 도감</a>
+        <a href="howto.html">구름 다듬는 법</a>
+        <a href="cloud-atelier.html">미니 체험</a>
+        <a href="#letters">구름 편지</a>
+        <a href="privacy.html">개인정보·광고 안내</a>
+      </div>
+    </div>
+    <p class="fineprint">구름 다듬소는 하늘 관찰을 주제로 한 가상의 창작 세계입니다. 구름 도감의 분류·고도는 일반적인 기상 상식을 바탕으로 한 안내이며, 실제 날씨와 예보는 기상청 등 공식 기관의 정보를 확인해 주세요. 이 페이지는 외부 폰트·외부 스크립트를 불러오지 않습니다.<br>© 2026 구름 다듬소 · 문의 메일 자리(사람 손 필요) · <a href="privacy.html">개인정보처리방침</a></p>
+  </div>
+  <div class="wrap"><div class="slot slot-ad-foot" data-slot="adsense-footer" role="complementary" aria-label="광고 자리(하단)"><span><b>광고 슬롯 · 하단</b>애드센스/애드핏 코드 삽입 자리</span></div></div>
+</footer>
+
+<script>
+(function(){
+  'use strict';
+  var canvas = document.getElementById('cloudCard');
+  var ctx = canvas.getContext('2d');
+  var W = canvas.width, H = canvas.height;
+  var state = { sky:'morning', type:'cumulus', edge:45, thick:55, light:50, order:'' };
+
+  var SKIES = {
+    morning:{ top:'#BFD9F2', mid:'#E6F0FA', bot:'#FFF8EE', sun:'#FFF3D6', sunX:0.78, sunY:0.42, ink:'#26364A' },
+    noon:{ top:'#6FB2E8', mid:'#BFE0FA', bot:'#EAF6FF', sun:'#FFF9E8', sunX:0.72, sunY:0.28, ink:'#20344F' },
+    sunset:{ top:'#3B3F6E', mid:'#C26A79', bot:'#FFD9A8', sun:'#FFE2A8', sunX:0.30, sunY:0.66, ink:'#2A2238' },
+    night:{ top:'#0D1630', mid:'#1E2A44', bot:'#37476E', sun:'#E9F0FF', sunX:0.80, sunY:0.24, ink:'#F3F6FC' }
+  };
+  var TYPES = {
+    cirrus:{ name:'권운', band:'상층운 · 고도 5~13km', timeLabel:'높은 하늘', baseAlt:'약 8,000m 이상' },
+    cumulus:{ name:'적운', band:'수직 발달운 · 고도 1~2km', timeLabel:'오후', baseAlt:'1,000~2,000m' },
+    stratus:{ name:'층운', band:'하층운 · 고도 2km 이하', timeLabel:'이른', baseAlt:'500m 이하' },
+    cumulonimbus:{ name:'적란운', band:'수직 발달운 · 고도 1~12km', timeLabel:'한낮', baseAlt:'1,000~12,000m' }
+  };
+  var SKY_LABEL = { morning:'오전 일곱 시', noon:'오후 두 시', sunset:'오후 여섯 시', night:'밤 아홉 시' };
+
+  function edgeWord(v){ return v < 34 ? '가는' : (v < 67 ? '반듯한' : '너그러운'); }
+  function thickWord(v){ return v < 34 ? '얇은' : (v < 67 ? '도톰한' : '두꺼운'); }
+  function lightWord(v){ return v < 34 ? '차분한' : (v < 67 ? '윤기 있는' : '환한'); }
+
+  function cloudName(){
+    var t = TYPES[state.type];
+    return SKY_LABEL[state.sky] + ' · ' + edgeWord(state.edge) + ' ' + thickWord(state.thick) + ' ' + t.name;
+  }
+
+  function roundRect(c,x,y,w,h,r){ c.beginPath(); c.moveTo(x+r,y); c.arcTo(x+w,y,x+w,y+h,r); c.arcTo(x+w,y+h,x,y+h,r); c.arcTo(x,y+h,x,y,r); c.arcTo(x,y,x+w,y,r); c.closePath(); }
+
+  function puff(c,x,y,rx,ry,alpha,color){
+    var g = c.createRadialGradient(x-rx*0.25,y-ry*0.35,rx*0.1,x,y,rx);
+    g.addColorStop(0, 'rgba(255,255,255,'+Math.min(1,alpha+0.25)+')');
+    g.addColorStop(0.62, color);
+    g.addColorStop(1, 'rgba(255,255,255,0)');
+    c.save(); c.globalAlpha = alpha; c.fillStyle = g;
+    c.beginPath(); c.ellipse(x,y,rx,ry,0,0,Math.PI*2); c.fill(); c.restore();
+  }
+
+  function drawCloud(c, cx, cy, scale){
+    var k = scale || 1;
+    var th = 0.55 + state.thick/100 * 0.9;
+    var li = 0.35 + state.light/100 * 0.65;
+    var ed = state.edge/100;
+    c.save(); c.translate(cx, cy);
+    if(state.type === 'cirrus'){
+      c.strokeStyle = 'rgba(255,255,255,'+(0.45+li*0.5)+')';
+      c.lineCap = 'round';
+      for(var i=0;i<7;i++){
+        c.lineWidth = (5 + th*10) * (1 - i*0.09);
+        c.globalAlpha = 0.55 + li*0.35 - i*0.05;
+        c.beginPath();
+        c.moveTo(-300*k + i*22*k, -40*k + i*16*k);
+        c.quadraticCurveTo(0, -80*k + i*22*k + Math.sin(i)*20*k, 300*k - i*18*k, -30*k + i*20*k);
+        c.stroke();
+      }
+    } else if(state.type === 'stratus'){
+      for(var j=0;j<6;j++){
+        var y = -70*k + j*26*k;
+        puff(c, -150*k + (j%2)*120*k, y, 230*k*(0.8+th*0.25), 34*k*(0.9+th*0.4), 0.34+li*0.4, 'rgba(238,244,250,0.95)');
+        puff(c, 150*k - (j%2)*80*k, y, 210*k*(0.8+th*0.25), 30*k*(0.9+th*0.4), 0.30+li*0.4, 'rgba(226,236,246,0.95)');
+      }
+    } else if(state.type === 'cumulonimbus'){
+      var rows = 4 + Math.round(th*4);
+      for(var r=0;r<rows;r++){
+        var w = (1 - r/rows*0.72) * 230*k;
+        var yy = (120 - r*62)*k;
+        puff(c, 0, yy, w, 70*k, 0.5+li*0.4, 'rgba(214,226,240,0.95)');
+        puff(c, -w*0.5, yy+14*k, w*0.6, 52*k, 0.42+li*0.35, 'rgba(232,240,248,0.95)');
+        puff(c, w*0.5, yy+14*k, w*0.6, 52*k, 0.42+li*0.35, 'rgba(232,240,248,0.95)');
+      }
+      puff(c, 0, -rows*62*k+170*k, 210*k, 44*k, 0.5+li*0.4, 'rgba(240,246,252,0.95)');
+    } else {
+      var n = 5 + Math.round(th*4);
+      var baseY = 60*k;
+      for(var p=0;p<n;p++){
+        var ang = (p/(n-1) - 0.5) * Math.PI;
+        var px = Math.cos(ang) * 190*k * (0.9 + th*0.2);
+        var py = baseY - Math.sin(ang) * 90*k * (0.8 + th*0.45);
+        var pr = (72 + Math.sin(p*1.7)*16) * k * (0.75 + th*0.35);
+        puff(c, px, py, pr, pr*0.82, 0.5+li*0.45, 'rgba(255,255,255,0.98)');
+      }
+      puff(c, 0, baseY+22*k, 250*k*(0.9+th*0.2), 46*k, 0.55+li*0.4, 'rgba(248,251,255,0.98)');
+    }
+    // 한 땀: 가장자리 점선
+    if(ed > 0.02){
+      c.globalAlpha = 0.15 + ed*0.75;
+      c.strokeStyle = 'rgba(92,158,173,0.95)';
+      c.lineWidth = 2.6*k;
+      c.setLineDash([10*k, 9*k]);
+      c.beginPath();
+      c.ellipse(0, 10*k, 250*k, 118*k*(0.7+th*0.35), 0, Math.PI*0.04, Math.PI*0.96);
+      c.stroke();
+      c.setLineDash([]);
+    }
+    c.restore();
+  }
+
+  function drawCard(){
+    var sk = SKIES[state.sky];
+    var g = ctx.createLinearGradient(0,0,0,H);
+    g.addColorStop(0, sk.top); g.addColorStop(0.55, sk.mid); g.addColorStop(1, sk.bot);
+    ctx.fillStyle = g; ctx.fillRect(0,0,W,H);
+
+    // 해/달
+    var sx = sk.sunX*W, sy = sk.sunY*H;
+    var sg = ctx.createRadialGradient(sx, sy, 10, sx, sy, 230);
+    sg.addColorStop(0, sk.sun); sg.addColorStop(0.18, sk.sun); sg.addColorStop(1, 'rgba(255,255,255,0)');
+    ctx.save(); ctx.globalAlpha = state.sky==='night' ? 0.5 : (0.55 + state.light/200); ctx.fillStyle = sg; ctx.beginPath(); ctx.arc(sx,sy,230,0,Math.PI*2); ctx.fill(); ctx.restore();
+    if(state.sky==='night'){
+      ctx.save(); ctx.fillStyle = 'rgba(255,255,255,.8)';
+      var seeds = [0.12,0.22,0.34,0.47,0.58,0.7,0.83,0.91];
+      for(var i=0;i<seeds.length;i++){ var r = (i%3===0)?2.6:1.6; ctx.beginPath(); ctx.arc(seeds[i]*W, (0.12+((i*0.137)%0.5))*H, r, 0, Math.PI*2); ctx.fill(); }
+      ctx.restore();
+    }
+
+    // 구름
+    drawCloud(ctx, W*0.5, H*0.44, 1.02);
+
+    // 하단 여백(정보)
+    var grad = ctx.createLinearGradient(0,H*0.66,0,H);
+    grad.addColorStop(0,'rgba(255,255,255,0)'); grad.addColorStop(1,'rgba(255,255,255,0.86)');
+    ctx.fillStyle = grad; ctx.fillRect(0,H*0.66,W,H*0.34);
+
+    var ink = state.sky==='night' || state.sky==='sunset' ? '#1E2A44' : sk.ink;
+    ctx.fillStyle = 'rgba(38,54,74,.62)';
+    ctx.font = '600 30px system-ui, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif';
+    ctx.fillText('구름 다듬소 · 오늘의 구름 표', 72, 92);
+
+    ctx.fillStyle = ink;
+    ctx.font = '700 58px Georgia, "Nanum Myeongjo", serif';
+    var name = cloudName();
+    ctx.fillText(name, 72, 1010);
+
+    ctx.fillStyle = 'rgba(38,54,74,.78)';
+    ctx.font = '500 30px system-ui, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif';
+    ctx.fillText(TYPES[state.type].band + ' · ' + TYPES[state.type].baseAlt, 72, 1066);
+
+    var d = new Date();
+    var ymd = d.getFullYear() + '.' + String(d.getMonth()+1).padStart(2,'0') + '.' + String(d.getDate()).padStart(2,'0');
+    ctx.fillText('날짜 ' + ymd + '  ·  가장자리 ' + state.edge + ' / 두께 ' + state.thick + ' / 빛 ' + state.light, 72, 1116);
+
+    if(state.order && state.order.trim()){
+      ctx.fillStyle = 'rgba(38,54,74,.86)';
+      ctx.font = 'italic 500 32px Georgia, "Nanum Myeongjo", serif';
+      ctx.fillText('“' + state.order.trim().slice(0,30) + '”', 72, 1180);
+    }
+
+    ctx.fillStyle = 'rgba(38,54,74,.5)';
+    ctx.font = '500 26px system-ui, sans-serif';
+    ctx.fillText('everyday-one.github.io/gureum-dadeumso', 72, 1302);
+    // 테두리 한 땀
+    ctx.strokeStyle = 'rgba(38,54,74,.24)'; ctx.lineWidth = 3; ctx.setLineDash([14,12]);
+    roundRect(ctx, 26, 26, W-52, H-52, 36); ctx.stroke(); ctx.setLineDash([]);
+
+    document.getElementById('cardName').textContent = name;
+    document.getElementById('cardAlt').textContent = TYPES[state.type].band;
+  }
+
+  function bindChips(id, key){
+    var box = document.getElementById(id);
+    box.addEventListener('click', function(e){
+      var b = e.target.closest('button[data-'+key+']');
+      if(!b) return;
+      Array.prototype.forEach.call(box.querySelectorAll('button'), function(x){ x.setAttribute('aria-pressed','false'); });
+      b.setAttribute('aria-pressed','true');
+      state[key] = b.getAttribute('data-'+key);
+      drawCard();
+    });
+  }
+  bindChips('skyChips','sky');
+  bindChips('typeChips','type');
+
+  ['edge','thick','light'].forEach(function(id){
+    var el = document.getElementById(id), out = document.getElementById(id+'Val');
+    el.addEventListener('input', function(){ state[id] = parseInt(el.value,10); out.textContent = el.value; drawCard(); });
+  });
+  document.getElementById('order').addEventListener('input', function(e){ state.order = e.target.value; drawCard(); });
+
+  document.getElementById('resetBtn').addEventListener('click', function(){
+    state = { sky:'morning', type:'cumulus', edge:45, thick:55, light:50, order:'' };
+    document.querySelectorAll('#skyChips button').forEach(function(b){ b.setAttribute('aria-pressed', String(b.dataset.sky==='morning')); });
+    document.querySelectorAll('#typeChips button').forEach(function(b){ b.setAttribute('aria-pressed', String(b.dataset.type==='cumulus')); });
+    document.getElementById('edge').value = 45; document.getElementById('edgeVal').textContent = '45';
+    document.getElementById('thick').value = 55; document.getElementById('thickVal').textContent = '55';
+    document.getElementById('light').value = 50; document.getElementById('lightVal').textContent = '50';
+    document.getElementById('order').value = '';
+    drawCard();
+  });
+
+  document.getElementById('downloadBtn').addEventListener('click', function(){
+    try{
+      var a = document.createElement('a');
+      var name = cloudName().replace(/[·\s]+/g,'_').replace(/[^\w가-힣_-]/g,'');
+      a.download = '구름표_' + name + '.png';
+      a.href = canvas.toDataURL('image/png');
+      document.body.appendChild(a); a.click(); a.remove();
+    }catch(err){
+      alert('이 브라우저에서는 이미지 저장이 제한됩니다. 캔버스를 길게 눌러 저장해 주세요.');
+    }
+  });
+
+  // 뉴스레터 데모 폼 (전송 없음)
+  document.getElementById('letterForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = document.getElementById('email').value.trim();
+    var msg = document.getElementById('letterMsg');
+    if(!v || v.indexOf('@') < 1){ msg.textContent = '이메일 주소를 한 번 더 확인해 주세요.'; return; }
+    msg.textContent = '데모 화면입니다. 실제 구독은 스티비 폼 연결 후 작동합니다. (지금은 아무 정보도 전송되지 않았습니다.)';
+  });
+
+  // 데모 링크는 이동하지 않음
+  document.querySelectorAll('[data-demo-link="true"]').forEach(function(el){
+    el.addEventListener('click', function(e){ e.preventDefault(); });
+  });
+
+  // 모바일 메뉴
+  var menuBtn = document.getElementById('menuBtn'), nav = document.getElementById('nav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', String(open));
+  });
+
+  drawCard();
+})();
+</script>
+</body>
+</html>

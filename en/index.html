@@ -1,0 +1,604 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cloud Tailor — We tailor today's sky, one stitch at a time | Cloud Atlas &amp; Free Cloud Card Maker</title>
+<meta name="description" content="Cloud Tailor (Gureum Dadeumso) is a tiny sky-observation atelier. Learn the 10 cloud types, make a free Cloud Card of today's sky, and download a printable cloud atlas and 14-day sky journal.">
+<meta name="keywords" content="cloud tailor, cloud types, 10 cloud types, cloud identification, cloud atlas, cloud watching, sky journal, printable cloud atlas, cloud card, cirrus, cumulus, stratus, cumulonimbus, altocumulus, cirrostratus">
+<meta name="theme-color" content="#EAF2FA">
+<link rel="canonical" href="https://everyday-one.github.io/gureum-dadeumso/en/">
+<link rel="alternate" hreflang="ko" href="https://everyday-one.github.io/gureum-dadeumso/">
+<link rel="alternate" hreflang="en" href="https://everyday-one.github.io/gureum-dadeumso/en/">
+<link rel="alternate" hreflang="x-default" href="https://everyday-one.github.io/gureum-dadeumso/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cloud Tailor (Gureum Dadeumso)">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:title" content="Cloud Tailor — We tailor today's sky, one stitch at a time">
+<meta property="og:description" content="Identify 10 cloud types, make a free Cloud Card of today's sky, and download a printable cloud atlas. Free, no login, no install.">
+<meta property="og:url" content="https://everyday-one.github.io/gureum-dadeumso/en/">
+<meta property="og:image" content="https://everyday-one.github.io/gureum-dadeumso/en/assets/og_cloud_tailor_1200x630.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cloud Tailor — a soft sunset cloud with a dashed stitch line">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cloud Tailor — We tailor today's sky, one stitch at a time">
+<meta name="twitter:description" content="10 cloud types · free Cloud Card maker · printable cloud atlas">
+<meta name="twitter:image" content="https://everyday-one.github.io/gureum-dadeumso/en/assets/og_cloud_tailor_1200x630.png">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23EAF2FA'/%3E%3Cpath d='M18 42c-6 0-10-4-10-9s4-9 10-9c1-7 7-12 14-12 8 0 14 6 15 14 6 0 10 4 10 9s-4 9-10 9z' fill='%23fff' stroke='%2326364A' stroke-opacity='.2' stroke-width='1.5'/%3E%3Cpath d='M16 41c10 4 22 4 32 0' fill='none' stroke='%235C9EAD' stroke-width='2' stroke-linecap='round' stroke-dasharray='3 4'/%3E%3C/svg%3E">
+<style>
+:root{
+  --morning:#EAF2FA; --cloud:#FFFFFF; --ink:#26364A; --apricot:#F2A46B; --dew:#5C9EAD;
+  --fog:#7C8B9C; --night:#1E2A44; --line:rgba(38,54,74,.14); --soft:rgba(38,54,74,.06);
+  --sans: system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  --serif: Georgia, "Iowan Old Style", "Times New Roman", "Liberation Serif", serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--morning);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;letter-spacing:-.005em;overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:12px;top:12px;z-index:99;background:#fff;padding:8px 12px;border-radius:8px}
+:focus-visible{outline:2px solid var(--dew);outline-offset:3px;border-radius:6px}
+header.site{position:sticky;top:0;z-index:30;background:rgba(234,242,250,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px;position:relative}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--serif);font-weight:700;font-size:19px;letter-spacing:.01em}
+.brand svg{width:30px;height:30px;flex:none}
+.brand small{display:block;font-family:var(--sans);font-weight:600;font-size:9.5px;letter-spacing:.18em;color:var(--fog);line-height:1}
+.navlinks{display:flex;align-items:center;gap:20px;font-size:14px;color:rgba(38,54,74,.82)}
+.navlinks a{text-decoration:none;padding:6px 0;border-bottom:1px solid transparent}
+.navlinks a:hover{border-bottom-color:var(--ink)}
+.navlinks a.lang{border:1px solid var(--line);border-radius:999px;padding:4px 12px;background:#fff;font-size:13px}
+.menu-btn{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 12px;font:inherit;font-size:13px;cursor:pointer}
+.hero{position:relative;padding:60px 0 30px;overflow:hidden}
+.hero .cloud-bg{position:absolute;inset:0;pointer-events:none;z-index:0}
+.hero .inner{position:relative;z-index:1;max-width:780px}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.16em;color:var(--dew);font-weight:700;text-transform:uppercase}
+h1{font-family:var(--serif);font-size:clamp(32px,4.6vw,54px);line-height:1.2;margin:14px 0 14px;letter-spacing:-.015em}
+.lead{font-size:clamp(15.5px,1.5vw,18px);color:rgba(38,54,74,.82);margin:0 0 24px;max-width:640px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;border:1px solid var(--ink);background:var(--ink);color:#fff;font:inherit;font-size:15px;font-weight:600;text-decoration:none;cursor:pointer;transition:transform .15s ease,background .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn.ghost{background:#fff;color:var(--ink)}
+.btn.apricot{background:var(--apricot);border-color:var(--apricot);color:#3a2412}
+.btn.small{min-height:40px;padding:0 16px;font-size:14px}
+.btn[aria-disabled="true"]{opacity:.55;cursor:not-allowed;transform:none}
+.hero-note{margin-top:16px;font-size:13px;color:var(--fog)}
+.fc{position:absolute;border-radius:999px;background:#fff;opacity:.7;filter:blur(1px);animation:drift linear infinite}
+@keyframes drift{from{transform:translateX(-12vw)}to{transform:translateX(112vw)}}
+section{padding:48px 0;border-top:1px solid var(--line)}
+section.first{border-top:0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+h2{font-family:var(--serif);font-size:clamp(23px,2.6vw,33px);margin:0;letter-spacing:-.01em;line-height:1.28}
+h3{font-size:18px;margin:0 0 6px}
+.sub{color:rgba(38,54,74,.72);margin:6px 0 0;font-size:14.5px}
+.more{font-size:14px;color:var(--dew);text-decoration:none;white-space:nowrap}
+.more:hover{text-decoration:underline}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px}
+.step-label{display:flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.08em;color:var(--dew);margin-bottom:8px;text-transform:uppercase}
+.step-label i{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--dew);color:#fff;font-style:normal;font-size:11px}
+.panel p{margin:0;font-size:14.5px;color:rgba(38,54,74,.8)}
+.touches{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+.touch{border:1.5px dashed rgba(38,54,74,.22);border-radius:12px;padding:16px;background:rgba(255,255,255,.6)}
+.touch b{display:block;font-family:var(--serif);font-size:16.5px;margin-bottom:4px}
+.touch span{font-size:13.5px;color:rgba(38,54,74,.75)}
+.card-show{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:28px;align-items:center}
+.card-frame{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;box-shadow:0 8px 24px rgba(38,54,74,.06)}
+.card-frame img{border-radius:10px;width:100%;height:auto}
+.card-meta{margin-top:8px;font-size:12px;color:var(--fog);text-align:center}
+.checklist{margin:10px 0 0;padding-left:18px;font-size:14.5px;color:rgba(38,54,74,.82)}
+.checklist li{margin:4px 0}
+.type-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.tcard{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:3px}
+.tcard .band{font-size:11px;letter-spacing:.06em;color:var(--dew);font-weight:700;text-transform:uppercase}
+.tcard strong{font-size:16.5px}
+.tcard em{font-style:normal;font-size:12px;color:var(--fog)}
+.tcard p{margin:4px 0 0;font-size:13.5px;color:rgba(38,54,74,.78);line-height:1.55}
+.tcard .ko{font-family:var(--sans);font-weight:600;color:var(--dew)}
+.table-scroll{overflow-x:auto;margin-top:16px}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:14px;min-width:560px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:rgba(92,158,173,.08);font-size:13px;letter-spacing:.02em}
+tr:last-child td{border-bottom:0}
+.shop-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.product{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:8px}
+.product.featured{border-color:var(--dew);box-shadow:0 8px 24px rgba(38,54,74,.07)}
+.product .tag{align-self:flex-start;font-size:11px;letter-spacing:.06em;color:var(--dew);border:1px solid var(--line);border-radius:999px;padding:2px 10px;text-transform:uppercase;font-weight:700}
+.product h3{font-family:var(--serif);font-size:20px;margin:2px 0 0}
+.product .price{font-size:24px;font-weight:700}
+.product .price small{font-size:13px;font-weight:500;color:var(--fog)}
+.product ul{margin:4px 0 10px;padding-left:18px;font-size:14px;color:rgba(38,54,74,.8)}
+.product ul li{margin:3px 0}
+.product .btn{margin-top:auto}
+.product .fine{font-size:11.5px;color:var(--fog);margin:6px 0 0}
+.letters{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,380px);gap:28px;align-items:start}
+.letter-sample{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}
+.letter-sample p{margin:0 0 10px;font-size:14.5px}
+.letter-sample .sig{color:var(--fog);font-size:13px;margin:0}
+.fake-form{display:flex;gap:8px;flex-wrap:wrap}
+.fake-form input{flex:1 1 180px;min-height:46px;border:1px solid var(--line);border-radius:10px;padding:0 12px;font:inherit;font-size:14.5px;background:#f8fbfe;color:var(--ink)}
+.form-note{font-size:12.5px;color:var(--fog);margin-top:8px}
+.msg{min-height:20px;font-size:13px;color:var(--dew);margin-top:8px}
+.support-box{background:linear-gradient(135deg,#fff 0%,#fff7ee 100%);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.support-box p{margin:4px 0 0;font-size:14px;color:rgba(38,54,74,.78)}
+.faq{display:grid;gap:10px;margin-top:14px}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+summary{cursor:pointer;font-weight:600;font-size:15px}
+details p{margin:8px 0 0;font-size:14px;color:rgba(38,54,74,.8)}
+footer.site{border-top:1px solid var(--line);padding:34px 0 46px;font-size:13px;color:rgba(38,54,74,.68)}
+.foot-grid{display:flex;gap:24px;justify-content:space-between;flex-wrap:wrap}
+.foot-links{display:flex;gap:16px;flex-wrap:wrap}
+.foot-links a{text-decoration:none}
+.foot-links a:hover{text-decoration:underline}
+.fineprint{margin-top:18px;font-size:12px;color:var(--fog);line-height:1.7}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .fc{animation:none!important}
+  .btn{transition:none}
+}
+@media (max-width: 980px){
+  .steps,.touches,.type-grid,.shop-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .card-show,.letters{grid-template-columns:1fr}
+}
+@media (max-width: 640px){
+  .wrap{padding:0 18px}
+  .navlinks{display:none}
+  .menu-btn{display:inline-flex}
+  .nav.open .navlinks{display:flex;position:absolute;left:0;right:0;top:64px;background:#fff;border-bottom:1px solid var(--line);padding:12px 18px;flex-direction:column;align-items:flex-start;gap:6px}
+  .steps,.touches,.type-grid,.shop-grid{grid-template-columns:1fr}
+  .hero{padding:38px 0 18px}
+  .cta-row .btn{flex:1 1 100%}
+  section{padding:34px 0}
+  .panel{padding:16px}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://everyday-one.github.io/gureum-dadeumso/en/#website",
+      "name": "Cloud Tailor",
+      "alternateName": "Gureum Dadeumso",
+      "url": "https://everyday-one.github.io/gureum-dadeumso/en/",
+      "inLanguage": "en",
+      "description": "Cloud Tailor is a tiny sky-observation atelier. We never make clouds; we trim the edges, weight and light of clouds drifting past and hand today's sky back to you."
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://everyday-one.github.io/gureum-dadeumso/cloud-atelier.html#app",
+      "name": "Cloud Card maker (mini atelier)",
+      "url": "https://everyday-one.github.io/gureum-dadeumso/cloud-atelier.html",
+      "applicationCategory": "DesignApplication",
+      "operatingSystem": "Any (Web browser)",
+      "isAccessibleForFree": true,
+      "inLanguage": "ko",
+      "description": "Pick a mood, weather and time of day, choose a cloud form, tune the edge, stitch and tint, and save a 1080x1350 Cloud Card PNG. Free, no login.",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://everyday-one.github.io/gureum-dadeumso/en/#faq",
+      "mainEntity": [
+        {"@type": "Question", "name": "Is Cloud Tailor free to use?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The Cloud Card maker and the mini atelier are free, need no login and no install. Your card is drawn in your own browser and is not uploaded to a server."}},
+        {"@type": "Question", "name": "Does Cloud Tailor make new clouds?", "acceptedAnswer": {"@type": "Answer", "text": "No. Cloud Tailor never makes clouds. It only trims the edge, weight and light of a cloud already drifting past, and hands today's sky back to you."}},
+        {"@type": "Question", "name": "How many cloud types are there?", "acceptedAnswer": {"@type": "Answer", "text": "The standard meteorological classification has ten cloud genera (cirrus, cirrostratus, cirrocumulus, altostratus, altocumulus, stratus, stratocumulus, nimbostratus, cumulus and cumulonimbus). Cloud Tailor adds fog as an eleventh card."}},
+        {"@type": "Question", "name": "Are the cloud altitudes an official weather forecast?", "acceptedAnswer": {"@type": "Answer", "text": "No. Cloud classifications and altitudes on this site are general weather knowledge for sky watching, not an official forecast. For real weather warnings and forecasts, check your national weather service."}},
+        {"@type": "Question", "name": "What is a Cloud Card?", "acceptedAnswer": {"@type": "Answer", "text": "A Cloud Card is a small 4:5 card (1080x1350 PNG) recording the date, time, altitude band and name of the cloud you trimmed today, with one line of your own."}}
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://everyday-one.github.io/gureum-dadeumso/#org",
+      "name": "Cloud Tailor (Gureum Dadeumso)",
+      "url": "https://everyday-one.github.io/gureum-dadeumso/en/",
+      "description": "A sky-observation craft atelier and fictional creative world."
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://everyday-one.github.io/gureum-dadeumso/en/#breadcrumb",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Cloud Tailor (Korean)", "item": "https://everyday-one.github.io/gureum-dadeumso/"},
+        {"@type": "ListItem", "position": 2, "name": "English", "item": "https://everyday-one.github.io/gureum-dadeumso/en/"}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site">
+  <div class="wrap">
+    <nav class="nav" id="nav" aria-label="Main menu">
+      <a class="brand" href="./index.html" aria-label="Cloud Tailor home">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#EAF2FA"/><path d="M18 42c-6 0-10-4-10-9s4-9 10-9c1-7 7-12 14-12 8 0 14 6 15 14 6 0 10 4 10 9s-4 9-10 9z" fill="#fff" stroke="#26364A" stroke-opacity=".2" stroke-width="1.5"/><path d="M16 41c10 4 22 4 32 0" fill="none" stroke="#5C9EAD" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 4"/></svg>
+        <span>Cloud Tailor<small>GUREUM DADEUMSO</small></span>
+      </a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <div class="navlinks">
+        <a href="#atelier">The atelier</a>
+        <a href="#types">Cloud types</a>
+        <a href="#atlas">Cloud atlas</a>
+        <a href="#shop">Shop</a>
+        <a href="#newsletter">Cloud Letter</a>
+        <a class="lang" href="../index.html" hreflang="ko" lang="ko">한국어</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero first" aria-labelledby="heroTitle">
+    <div class="cloud-bg" aria-hidden="true">
+      <span class="fc" style="width:160px;height:48px;top:18%;animation-duration:46s;animation-delay:-8s"></span>
+      <span class="fc" style="width:90px;height:30px;top:62%;opacity:.5;animation-duration:62s;animation-delay:-30s"></span>
+      <span class="fc" style="width:220px;height:60px;top:80%;opacity:.4;animation-duration:80s;animation-delay:-50s"></span>
+    </div>
+    <div class="wrap inner">
+      <span class="kicker">Sky-observation atelier · Cloud Ridge, 2,000 m</span>
+      <h1 id="heroTitle">We tailor today's sky —<br>one stitch at a time.</h1>
+      <p class="lead">Cloud Tailor never makes clouds. We simply trim the <strong>edge</strong>, the <strong>weight</strong> and the <strong>light</strong> of a cloud drifting past, and hand today's sky back to you as a small <strong>Cloud Card</strong>.</p>
+      <div class="cta-row">
+        <a class="btn apricot" href="../cloud-atelier.html">Try the free Cloud Card maker</a>
+        <a class="btn ghost" href="assets/cloud-atlas-starter-free.pdf" download>Download the free Starter Atlas (PDF)</a>
+      </div>
+      <p class="hero-note">Free · no install · no login · the Cloud Card maker opens in Korean with a visual, step-by-step interface · your card stays in your browser.</p>
+    </div>
+  </section>
+
+  <!-- WHAT IT IS -->
+  <section id="atelier" aria-labelledby="atelierTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">The atelier</span>
+          <h2 id="atelierTitle">Three stitches are all it takes</h2>
+          <p class="sub">No account, no download. Pick a sky, pick a cloud, and tune three stitches to save today's Cloud Card.</p>
+        </div>
+        <a class="more" href="#types">See the 10 cloud types + fog →</a>
+      </div>
+      <div class="steps">
+        <div class="panel">
+          <div class="step-label"><i>1</i> Pick today's sky</div>
+          <p>Choose the time of day closest to now — dawn, noon, sunset or night. The sky colour and the sun or moon move with it.</p>
+        </div>
+        <div class="panel">
+          <div class="step-label"><i>2</i> Pick a cloud</div>
+          <p>Cirrus (feather strokes), cumulus (cotton puffs), stratus (grey blanket) or cumulonimbus (tall tower). Choose the one that looks like your sky.</p>
+        </div>
+        <div class="panel">
+          <div class="step-label"><i>3</i> Three stitches &amp; one line</div>
+          <p>Tune the edge, the stitch and the tint, write one line on your order slip, and save your Cloud Card as a 1080×1350 PNG.</p>
+        </div>
+      </div>
+      <div class="touches">
+        <div class="touch"><b>Edge stitch</b><span>Trim the outline of the cloud — sharp, even, or generous.</span></div>
+        <div class="touch"><b>Weight stitch</b><span>Decide how thick or light the cloud should sit in the sky.</span></div>
+        <div class="touch"><b>Light stitch</b><span>Blush the cloud with the apricot light of sunset, or keep it calm.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLOUD CARD -->
+  <section id="card" aria-labelledby="cardTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">What is a Cloud Card?</span>
+          <h2 id="cardTitle">A small card that keeps today's sky</h2>
+        </div>
+      </div>
+      <div class="card-show">
+        <div>
+          <div class="card-frame">
+            <img src="assets/sample-cloud-card-sunset.png" width="1080" height="1350" loading="lazy" alt="Sample Cloud Card: an apricot-lit cumulus cloud on a sunset sky, captioned with a date, cloud name and one-line note in Korean">
+          </div>
+          <p class="card-meta">Sample Cloud Card · 1080×1350 PNG · sunset, apricot cumulus</p>
+        </div>
+        <div>
+          <p class="sub" style="margin-top:0">A Cloud Card is a 4:5 card recording the time, altitude band and name of the cloud you trimmed today, with one line of your own. It is drawn entirely in your browser and never sent to a server.</p>
+          <ul class="checklist">
+            <li>Look at the sky for one minute at the same time each day.</li>
+            <li>Choose the cloud name and tune the three stitches.</li>
+            <li>Write one line — “on the way home”, “first autumn sky”.</li>
+            <li>Save the PNG and keep it, share it, or pin it in your journal.</li>
+          </ul>
+          <div class="cta-row" style="margin-top:18px">
+            <a class="btn" href="../cloud-atelier.html">Open the mini atelier →</a>
+            <a class="btn ghost" href="../index.html#atelier">Open the quick Cloud Card maker</a>
+          </div>
+          <p class="form-note">Both tools are free and run with no external fonts or trackers. Interface language: Korean.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLOUD TYPES -->
+  <section id="types" aria-labelledby="typesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">Cloud atlas · 10 cloud genera + fog</span>
+          <h2 id="typesTitle">Ten cloud types, one glance at a time</h2>
+          <p class="sub">Clouds are grouped by altitude and shape. Altitudes below are approximate ranges for sky watching.</p>
+        </div>
+        <a class="more" href="../clouds.html" hreflang="ko" lang="ko">Full guide (Korean) →</a>
+      </div>
+      <div class="type-grid">
+        <div class="tcard"><span class="band">High cloud · 5–13 km</span><strong>Cirrus <span class="ko">권운</span></strong><em>Cirrus · Ci</em><p>Feathery white streaks made of ice crystals, high on a clear day.</p></div>
+        <div class="tcard"><span class="band">High cloud · 5–13 km</span><strong>Cirrostratus <span class="ko">권층운</span></strong><em>Cirrostratus · Cs</em><p>A thin veil over the whole sky that can ring the sun or moon with a halo.</p></div>
+        <div class="tcard"><span class="band">High cloud · 5–13 km</span><strong>Cirrocumulus <span class="ko">권적운</span></strong><em>Cirrocumulus · Cc</em><p>Tiny white flakes lined up like ripples, with blue sky showing between.</p></div>
+        <div class="tcard"><span class="band">Mid cloud · 2–7 km</span><strong>Altostratus <span class="ko">고층운</span></strong><em>Altostratus · As</em><p>A grey sheet that dims the sun into a soft glow.</p></div>
+        <div class="tcard"><span class="band">Mid cloud · 2–7 km</span><strong>Altocumulus <span class="ko">고적운</span></strong><em>Altocumulus · Ac</em><p>Flocks of white pieces, like sheep scattered across a blue field.</p></div>
+        <div class="tcard"><span class="band">Low cloud · below 2 km</span><strong>Stratus <span class="ko">층운</span></strong><em>Stratus · St</em><p>A low grey blanket, sometimes drizzling fine mist.</p></div>
+        <div class="tcard"><span class="band">Low cloud · below 2 km</span><strong>Stratocumulus <span class="ko">층적운</span></strong><em>Stratocumulus · Sc</em><p>Large rolls lined up low in the sky — they blush beautifully at sunset.</p></div>
+        <div class="tcard"><span class="band">Low cloud · below 2 km</span><strong>Nimbostratus <span class="ko">난층운</span></strong><em>Nimbostratus · Ns</em><p>A heavy dark-grey veil bringing steady rain or snow.</p></div>
+        <div class="tcard"><span class="band">Vertical · 1–2 km base</span><strong>Cumulus <span class="ko">적운</span></strong><em>Cumulus · Cu</em><p>Flat base, puffy top — the cotton-puff cloud of a clear afternoon.</p></div>
+        <div class="tcard"><span class="band">Vertical · 1–12 km</span><strong>Cumulonimbus <span class="ko">적란운</span></strong><em>Cumulonimbus · Cb</em><p>A tower reaching 12 km whose top may spread into an anvil. Can bring showers and thunder — check the official forecast.</p></div>
+        <div class="tcard"><span class="band">Ground level · cloud's cousin</span><strong>Fog <span class="ko">안개</span></strong><em>Fog</em><p>A cloud lying close to the ground. Called fog when visibility drops below 1 km.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ATLAS / FREE VS COMPLETE -->
+  <section id="atlas" aria-labelledby="atlasTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">Free &amp; Complete Atlas</span>
+          <h2 id="atlasTitle">Start free, keep the complete atlas</h2>
+          <p class="sub">The Starter Atlas is free to download. The Complete Atlas adds the rest of the cloud family, a 14-day journal and printable extras — 41 pages in all.</p>
+        </div>
+        <div class="cta-row">
+          <a class="btn small" href="assets/cloud-atlas-starter-free.pdf" download>Free Starter Atlas (PDF)</a>
+          <a class="btn small ghost" href="assets/complete-atlas-preview.pdf">Complete Atlas preview (10-page PDF)</a>
+        </div>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr><th>What's inside</th><th>Starter Atlas · free</th><th>Complete Atlas · 41 pages</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Cloud cards</td><td>6 (cirrus, cumulus, stratus, cumulonimbus, altocumulus, nimbostratus)</td><td><strong>11</strong> — all 10 genera + fog</td></tr>
+            <tr><td>Altitude &amp; classification chart</td><td>Chart in the booklet</td><td>Chart + printable <strong>classification poster</strong></td></tr>
+            <tr><td>Observation guides</td><td>Basic season &amp; time tips</td><td><strong>Expanded</strong> season, time-of-day &amp; weather guides</td></tr>
+            <tr><td>Sky journal</td><td>7-day journal</td><td><strong>14-day</strong> sky journal</td></tr>
+            <tr><td>Printable stickers</td><td>12</td><td><strong>24</strong></td></tr>
+            <tr><td>Printable bookmarks</td><td>4</td><td><strong>8</strong></td></tr>
+            <tr><td>Cloud Card how-to</td><td>Yes</td><td>Yes</td></tr>
+            <tr><td>License</td><td>Personal use</td><td>Personal use (no resale of original files)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOP -->
+  <section id="shop" aria-labelledby="shopTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">Shop · Gumroad</span>
+          <h2 id="shopTitle">The complete sky, ready to print</h2>
+          <p class="sub">Digital downloads. Prices are planned in USD on Gumroad. Personal-use license included with every product.</p>
+        </div>
+        <a class="more" href="assets/complete-atlas-preview.pdf">Preview the Complete Atlas →</a>
+      </div>
+      <div class="shop-grid">
+        <div class="product featured">
+          <span class="tag">Most loved</span>
+          <h3>Complete Atlas PDF</h3>
+          <div class="price">$4.50 <small>· ₩5,900 suggested</small></div>
+          <ul>
+            <li>41-page printable PDF (A4, 100% scale)</li>
+            <li>11 cloud cards · classification poster</li>
+            <li>Season, time &amp; weather observation guides</li>
+            <li>14-day sky journal · 24 stickers · 8 bookmarks</li>
+            <li>Personal-use license</li>
+          </ul>
+          <a class="btn apricot" href="#shop" data-gumroad="atlas" data-fallback="Gumroad checkout opens at launch — the preview PDF is already available above.">Get it on Gumroad</a>
+          <p class="fine" data-gumroad-status="atlas">Gumroad link placeholder — replace at launch.</p>
+        </div>
+        <div class="product">
+          <span class="tag">Wallpaper pack</span>
+          <h3>Cloud Tailor Wallpaper Pack</h3>
+          <div class="price">$3.00 <small>· ₩3,900 suggested</small></div>
+          <ul>
+            <li>5 desktop wallpapers (1920×1080 PNG)</li>
+            <li>3 mobile wallpapers (1080×1920 PNG)</li>
+            <li>Dawn, morning, noon, sunset &amp; night skies</li>
+            <li>Small Cloud Tailor wordmark on each</li>
+            <li>Personal-use license</li>
+          </ul>
+          <a class="btn" href="#shop" data-gumroad="wallpaper" data-fallback="Gumroad checkout opens at launch — watch this space.">Get it on Gumroad</a>
+          <p class="fine" data-gumroad-status="wallpaper">Gumroad link placeholder — replace at launch.</p>
+        </div>
+        <div class="product">
+          <span class="tag">Best value</span>
+          <h3>Complete Set</h3>
+          <div class="price">$6.00 <small>· ₩7,900 suggested</small></div>
+          <ul>
+            <li>Complete Atlas PDF (41 pages)</li>
+            <li>Wallpaper Pack (8 PNGs)</li>
+            <li>Save about 19% versus buying separately</li>
+            <li>Personal-use license</li>
+          </ul>
+          <a class="btn" href="#shop" data-gumroad="bundle" data-fallback="Gumroad checkout opens at launch — watch this space.">Get the complete set</a>
+          <p class="fine" data-gumroad-status="bundle">Gumroad link placeholder — replace at launch.</p>
+        </div>
+      </div>
+      <p class="form-note">No purchase is possible from this page yet: the Gumroad store is opened by the operator. Prices, fees and payout terms are subject to change — check Gumroad's official help pages before buying.</p>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section id="newsletter" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="letters">
+        <div>
+          <span class="kicker">Cloud Letter · weekly</span>
+          <h2 id="newsTitle">One cloud a week, in your inbox</h2>
+          <p class="sub">A short letter about the week's cloud, one stitching tip and one prescription line. Free, and you can leave any time. (Letters are written in Korean.)</p>
+          <div class="letter-sample" style="margin-top:16px">
+            <p><strong>Cloud Letter #1 — Cirrus</strong><br>The highest feathers in the sky. Cirrus forms 5–13 km up, where water freezes into small ice crystals — that is why it looks like brush strokes of white.</p>
+            <p>This week's tip: if you see feathery streaks above, name them once. The same sky looks a little different after that.</p>
+            <p class="sig">— Som, the cloud tailor</p>
+          </div>
+        </div>
+        <div class="panel">
+          <form class="fake-form" id="letterForm" novalidate>
+            <input id="email" type="email" inputmode="email" placeholder="Email address" autocomplete="email" aria-label="Email address">
+            <button class="btn small" type="submit">Subscribe</button>
+          </form>
+          <p class="msg" id="letterMsg" aria-live="polite"></p>
+          <p class="form-note">Newsletter delivery is handled by Stibee (Korean). The signup form link is activated when the operator connects the Stibee account — this page does not send your address anywhere yet.</p>
+          <div class="support-box" id="support" style="margin-top:22px">
+            <div>
+              <strong>A drop of dew · support</strong>
+              <p>If Cloud Tailor made your sky a little better, you can leave a drop of dew on Buy Me a Coffee.</p>
+            </div>
+            <a class="btn small ghost" href="#support" data-support="bmc" data-fallback="Support link placeholder — activated at launch.">Buy Me a Coffee</a>
+          </div>
+          <p class="msg" data-support-status="bmc" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <span class="kicker">FAQ</span>
+      <h2 id="faqTitle">Questions before you start</h2>
+      <div class="faq">
+        <details>
+          <summary>Is Cloud Tailor free to use?</summary>
+          <p>Yes. The Cloud Card maker and the mini atelier are free, need no login and no install. Your card is drawn in your own browser and is not uploaded to a server.</p>
+        </details>
+        <details>
+          <summary>Does Cloud Tailor make new clouds?</summary>
+          <p>No. Cloud Tailor never makes clouds. It only trims the edge, weight and light of a cloud already drifting past, and hands today's sky back to you.</p>
+        </details>
+        <details>
+          <summary>How many cloud types are there?</summary>
+          <p>The standard meteorological classification has ten cloud genera — cirrus, cirrostratus, cirrocumulus, altostratus, altocumulus, stratus, stratocumulus, nimbostratus, cumulus and cumulonimbus. Cloud Tailor adds fog as an eleventh card.</p>
+        </details>
+        <details>
+          <summary>Are the cloud altitudes an official weather forecast?</summary>
+          <p>No. Cloud classifications and altitudes on this site are general weather knowledge for sky watching, not an official forecast. For real weather warnings and forecasts, check your national weather service (in Korea: the Korea Meteorological Administration).</p>
+        </details>
+        <details>
+          <summary>What is a Cloud Card?</summary>
+          <p>A Cloud Card is a small 4:5 card (1080×1350 PNG) recording the date, time, altitude band and name of the cloud you trimmed today, with one line of your own.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <strong style="font-family:var(--serif);font-size:17px">Cloud Tailor</strong>
+        <p style="margin:6px 0 0">We tailor the edge of passing clouds and hand today's sky back to you.</p>
+      </div>
+      <div class="foot-links">
+        <a href="../index.html" hreflang="ko" lang="ko">Korean home · 한국어</a>
+        <a href="../clouds.html" hreflang="ko" lang="ko">Cloud atlas (KO)</a>
+        <a href="../howto.html" hreflang="ko" lang="ko">How-to (KO)</a>
+        <a href="../cloud-atelier.html" hreflang="ko" lang="ko">Mini atelier (KO)</a>
+        <a href="../privacy.html" hreflang="ko" lang="ko">Privacy (KO)</a>
+      </div>
+    </div>
+    <p class="fineprint">Cloud Tailor (Gureum Dadeumso) is a fictional sky-observation craft atelier and creative world. Cloud classification and altitudes are general weather knowledge, not an official forecast; for real weather, check the Korea Meteorological Administration or your national weather service. This page does not load external fonts, scripts or tracking pixels.<br>© 2026 Cloud Tailor · Gureum Dadeumso · everyday-one.github.io/gureum-dadeumso/en/</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ---- Mobile menu ---- */
+  var nav = document.getElementById('nav');
+  var menuBtn = document.getElementById('menuBtn');
+  if (menuBtn && nav) {
+    menuBtn.addEventListener('click', function () {
+      var open = nav.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    nav.querySelectorAll('.navlinks a').forEach(function (a) {
+      a.addEventListener('click', function () {
+        nav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+  }
+
+  /* ---- Launch links (fill in when the store / support page is live) ----
+     GUMROAD_LINKS: paste the Gumroad product URLs here. While empty, the
+     buttons stay on the page and explain that checkout opens at launch. */
+  var GUMROAD_LINKS = {
+    atlas: '',
+    wallpaper: '',
+    bundle: ''
+  };
+  var SUPPORT_LINKS = {
+    bmc: ''
+  };
+
+  function wire(selector, map, attr, statusAttr, fallbackAttr) {
+    document.querySelectorAll(selector).forEach(function (el) {
+      var key = el.getAttribute(attr);
+      var url = map[key];
+      var status = document.querySelector('[data-' + statusAttr + '="' + key + '"]');
+      if (url) {
+        el.setAttribute('href', url);
+        el.setAttribute('target', '_blank');
+        el.setAttribute('rel', 'noopener');
+        el.removeAttribute('aria-disabled');
+        if (status) { status.textContent = 'Opens in a new tab on Gumroad.'; }
+      } else {
+        el.setAttribute('aria-disabled', 'true');
+        if (status) { status.textContent = el.getAttribute(fallbackAttr) || 'Link placeholder — activated at launch.'; }
+        el.addEventListener('click', function (ev) {
+          ev.preventDefault();
+          if (status) { status.textContent = el.getAttribute(fallbackAttr) || 'Link placeholder — activated at launch.'; }
+        });
+      }
+    });
+  }
+  wire('[data-gumroad]', GUMROAD_LINKS, 'data-gumroad', 'gumroad-status', 'data-fallback');
+  wire('[data-support]', SUPPORT_LINKS, 'data-support', 'support-status', 'data-fallback');
+
+  /* ---- Newsletter form (visual only until Stibee is connected) ---- */
+  var form = document.getElementById('letterForm');
+  var email = document.getElementById('email');
+  var msg = document.getElementById('letterMsg');
+  if (form && email && msg) {
+    form.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var v = email.value.trim();
+      if (!v || v.indexOf('@') < 1 || v.indexOf('.', v.indexOf('@')) < 0) {
+        msg.textContent = 'Please enter an email address so we can tell you when the Cloud Letter opens.';
+        email.focus();
+        return;
+      }
+      msg.textContent = 'Thank you. The Cloud Letter signup (Stibee) is connected at launch — your address was not sent anywhere.';
+      form.reset();
+    });
+  }
+})();
+</script>
+</body>
+</html>
